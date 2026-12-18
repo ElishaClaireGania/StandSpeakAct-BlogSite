@@ -1,4 +1,5 @@
-** Introduction **
+Introduction 
+
 In an age where misinformation spreads faster than truth, StandSpeakAct emerges as a socially-driven educational blog platform designed to combat false narratives and amplify awareness of global issues. From climate change and teenage pregnancy to cyberbullying and data privacy, this platform empowers users to engage with factual content, share perspectives, and foster meaningful dialogue around the topics that matter most.
 
 Background
