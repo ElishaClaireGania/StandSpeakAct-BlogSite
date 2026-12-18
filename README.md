@@ -10,12 +10,13 @@ This platform is built to:
 
 
 Members:
-Cordero, Shane C.
 
-Jeerh, Satwinder R.
+Cordero, Shane C.
 
 Gania, Elisha Claire A.
 
 Guiao, Karl Christian D.
+
+Jeerh, Satwinder R.
 
 Puno, Kimberly Clarisse P.
