@@ -7,10 +7,21 @@ yarn-error.log*
 pnpm-debug.log*
 lerna-debug.log*
 
-node_modules
-dist
-dist-ssr
+# Dependencies (root and nested packages, including frontend/Vue)
+node_modules/
+**/node_modules/
+
+# Build outputs & frontend caches
+dist/
+**/dist/
+dist-ssr/
 *.local
+.nuxt/
+.output/
+.vite/
+.angular/
+.vuepress/dist/
+.eslintcache
 
 # Editor directories and files
 .vscode/*
