@@ -1,5 +1,15 @@
+# Dependencies (root and nested packages, including frontend/Vue)
+node_modules/
+**/node_modules/
+
+# Environment secrets
+.env
+.env.*
+!.env.example
+*.local
+
 # Logs
-logs
+logs/
 *.log
 npm-debug.log*
 yarn-debug.log*
@@ -7,27 +17,31 @@ yarn-error.log*
 pnpm-debug.log*
 lerna-debug.log*
 
-# Dependencies (root and nested packages, including frontend/Vue)
-node_modules/
-**/node_modules/
-
-# Build outputs & frontend caches
+# Build outputs, coverage & frontend caches
 dist/
 **/dist/
 dist-ssr/
-*.local
 .nuxt/
 .output/
 .vite/
 .angular/
 .vuepress/dist/
 .eslintcache
+.cache/
+coverage/
+*.lcov
+.nyc_output/
+tmp/
+temp/
+*.tgz
+*.timestamp-*
 
-# Editor directories and files
+# Editor directories and OS files
 .vscode/*
 !.vscode/extensions.json
-.idea
+.idea/
 .DS_Store
+Thumbs.db
 *.suo
 *.ntvs*
 *.njsproj
